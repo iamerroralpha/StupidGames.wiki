@@ -1,0 +1,3 @@
+Welcome to the StupidGames wiki!
+
+Check out [This Video](https://www.youtube.com/watch?v=LrEvoKI07Ww&feature=youtu.be) where is introduces a new concept at least for me: **sfml**, this is an [Organization](https://www.sfml-dev.org/) that provides a simple interface to the various components of your PC, to ease the development of games and multimedia applications. It is composed of five modules: system, window, graphics, audio and network. The guy is supposed to upload its github in a near future
